@@ -1,0 +1,8 @@
+
+streamlit==1.65.0
+ultralytics==8.4.176
+torch==2.14.1
+torchvision
+pandas
+Pillow
+opencv-python-headless
